@@ -1,4 +1,4 @@
-# 🚀 Repositorio de Prueba
+# 🚀 Repositorio de Prueba + Explicacion de PULL
 
 > Un repositorio de ejemplo creado para realizar pruebas, experimentos y demostraciones.
 
